@@ -1,92 +1,81 @@
 # Steven Peterson
 
-I build software to make messy real-world processes understandable.
+### AI-Augmented Systems Engineering · Hardware Research · Focused AI Systems
 
-My background is in infrastructure and operational systems. Much of my career has been spent diagnosing why organizations struggle with technology even when the software technically works. Over time I noticed a pattern: the failures stemmed from lack of workflow clarity, not lack of features.
+I build systems at the intersection of **artificial intelligence, experimental hardware, software, and real-world infrastructure**.
 
-My independent projects explore a simple question:
+My primary interest is not building one AI that tries to do everything.
 
-> Can software model how work actually happens instead of how documentation claims it happens?
+I believe in **focused AI systems**: specialized agents designed to understand a particular problem space extremely well, collaborate with other specialized systems, and extend what a human can realistically investigate or build.
 
-Most of what I build lives somewhere between operations, product design, and development.
+Much of my engineering work is AI-assisted.
 
----
+I use AI as an active research and development partner for code generation, technical analysis, debugging, experiment design, documentation, and reverse-engineering workflows. My role is to define the problem, architect the investigation, test hypotheses against real hardware, evaluate the results, and continuously steer the system toward a working solution.
 
-## Focus Areas
+## What I Work On
 
-**Operational clarity**  
-Tools that help people understand what is happening inside a system, not just what the final result was.
+**AI-Augmented Hardware Research**
 
-**Workflow modeling**  
-Representing real activities (manufacturing, learning, debugging, administration) as structured processes.
+Using specialized AI agents to investigate undocumented or unusual hardware, analyze behavior, generate testable hypotheses, develop experimental software, and validate results against physical systems.
 
-**Human-computer interaction**  
-Understanding how people think while using software, especially when tools become complex.
+**Hardware & Systems Hacking**
 
-**AI-assisted tooling**  
-Designing environments where humans and AI systems can collaborate reliably instead of unpredictably.
+Repurposing hardware beyond its original intended use, integrating incompatible systems, investigating undocumented interfaces, and building the mechanical and electronic infrastructure required to make experimental systems usable.
 
----
+**Linux & GPU Bring-Up**
 
-## Selected Projects
+Working with Linux hardware environments, Mesa/RADV, Vulkan, SPIR-V, build systems, compatibility testing, headless compute systems, and unusual GPU/APU configurations.
 
-### PlasticOS
-Manufacturing operations platform modeling inventory, machine wear, maintenance, and true production cost for small fabrication businesses.  
-Focus: turning workshop activity into observable operational data.
+**Embedded & Physical Computing**
 
-### Litura
-Reading engagement platform that measures comprehension behavior rather than simple book completion.  
-Focus: treating reading as a trainable cognitive skill.
+Experimenting with microcontrollers, CAN networks, sensors, PWM control, vehicle electronics, custom interfaces, and embedded displays.
 
-### CodeStory
-Repository context and documentation system intended to help developers and AI tools understand project structure and intent between sessions.  
-Focus: reducing context loss during software development.
+**Rapid Physical Prototyping**
 
-### Vibe Coder Starter Kit
-A published resource platform documenting structured workflows for independent developers working with AI coding tools.
+Designing and testing 3D-printed mounts, adapters, brackets, enclosures, and other components used to turn experimental hardware into functioning systems.
 
-### Admin-Tools
-Automation and operational scripting developed from real production IT environments.  
-Focus: reliability, repeatability, and environment visibility.
+**Focused AI Architecture**
 
----
+Designing AI systems around collections of specialized agents rather than relying exclusively on a single general-purpose model.
 
-## What I Care About
+## Current Research
 
-I am interested in the space where:
-- software meets real operations
-- tools meet human behavior
-- automation meets trust
+### AMD BC-250 / GFX1013
 
-Many systems assume ideal conditions: trained users, perfect documentation, stable processes. Real environments rarely look like that.
+Exploring the AMD BC-250 as an experimental computing platform, including Linux compatibility, Vulkan execution, GPU behavior, local AI inference, unusual hardware configurations, and compatibility-layer research.
 
-My work focuses on building tools that remain useful even when reality is inconsistent.
+Current work includes a multi-board BC-250 compute system installed into a repurposed Mac Pro chassis.
 
----
+### Console Compatibility Research
 
-## Current Direction
+Experimenting with PS5-derived hardware and the AnyPS5 compatibility project, including Vulkan device validation, GPU execution paths, shader translation testing, and BC-250-specific compatibility research.
 
-I am particularly interested in:
-- developer tooling
-- workflow automation
-- implementation engineering
-- systems reliability
-- AI-assisted software development
+### AI Hardware Lab
 
-I enjoy working on problems that sit between engineering, product, and user experience, especially where the main task is turning an unclear process into a repeatable one.
+Building an environment where AI agents can participate directly in hardware investigation:
 
----
+**Observe → hypothesize → test → measure → analyze → iterate**
 
-## Philosophy
+The objective is not to eliminate the engineer.
 
-Software usually records events after they happen.
+It is to dramatically increase the amount of engineering one person can perform.
 
-The more interesting problem is helping people understand a system *while it is happening*.
+## Engineering Philosophy
 
-If a system is observable, it becomes improvable.
+I care more about demonstrated behavior than assumptions.
+
+If documentation says something should work, test it.
+
+If documentation says something cannot work, test that too.
+
+AI makes it possible for an individual researcher to explore software stacks, hardware interfaces, documentation, source code, logs, measurements, and experimental results at a scale that previously required a much larger team.
+
+I'm interested in finding out what becomes possible when we use that capability deliberately.
+
+## Areas of Interest
+
+`AI Agents` · `Hardware Hacking` · `Linux` · `Vulkan` · `Mesa/RADV` · `GPU Computing` · `Embedded Systems` · `CAN Bus` · `ESP32` · `Reverse Engineering` · `3D Printing` · `Local AI` · `Systems Integration`
 
 ---
 
-## Contact
-
-GitHub Issues or Discussions are the best way to start a technical conversation.
+**Focused AI. Experimental hardware. Real-world validation.**
