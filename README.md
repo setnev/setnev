@@ -1,81 +1,80 @@
+<div align="center">
+
 # Steven Peterson
 
-### AI-Augmented Systems Engineering · Hardware Research · Focused AI Systems
+### AI-Augmented Systems Engineering · Open Infrastructure · Experimental Hardware
 
-I build systems at the intersection of **artificial intelligence, experimental hardware, software, and real-world infrastructure**.
+**I build software and systems that make unconventional ideas work in the real world.**
 
-My primary interest is not building one AI that tries to do everything.
+[Projects](#featured-projects) · [Research](#hardware--compatibility-research) · [How I Work](#how-i-work) · [GitHub](https://github.com/setnev?tab=repositories)
 
-I believe in **focused AI systems**: specialized agents designed to understand a particular problem space extremely well, collaborate with other specialized systems, and extend what a human can realistically investigate or build.
-
-Much of my engineering work is AI-assisted.
-
-I use AI as an active research and development partner for code generation, technical analysis, debugging, experiment design, documentation, and reverse-engineering workflows. My role is to define the problem, architect the investigation, test hypotheses against real hardware, evaluate the results, and continuously steer the system toward a working solution.
-
-## What I Work On
-
-**AI-Augmented Hardware Research**
-
-Using specialized AI agents to investigate undocumented or unusual hardware, analyze behavior, generate testable hypotheses, develop experimental software, and validate results against physical systems.
-
-**Hardware & Systems Hacking**
-
-Repurposing hardware beyond its original intended use, integrating incompatible systems, investigating undocumented interfaces, and building the mechanical and electronic infrastructure required to make experimental systems usable.
-
-**Linux & GPU Bring-Up**
-
-Working with Linux hardware environments, Mesa/RADV, Vulkan, SPIR-V, build systems, compatibility testing, headless compute systems, and unusual GPU/APU configurations.
-
-**Embedded & Physical Computing**
-
-Experimenting with microcontrollers, CAN networks, sensors, PWM control, vehicle electronics, custom interfaces, and embedded displays.
-
-**Rapid Physical Prototyping**
-
-Designing and testing 3D-printed mounts, adapters, brackets, enclosures, and other components used to turn experimental hardware into functioning systems.
-
-**Focused AI Architecture**
-
-Designing AI systems around collections of specialized agents rather than relying exclusively on a single general-purpose model.
-
-## Current Research
-
-### AMD BC-250 / GFX1013
-
-Exploring the AMD BC-250 as an experimental computing platform, including Linux compatibility, Vulkan execution, GPU behavior, local AI inference, unusual hardware configurations, and compatibility-layer research.
-
-Current work includes a multi-board BC-250 compute system installed into a repurposed Mac Pro chassis.
-
-### Console Compatibility Research
-
-Experimenting with PS5-derived hardware and the AnyPS5 compatibility project, including Vulkan device validation, GPU execution paths, shader translation testing, and BC-250-specific compatibility research.
-
-### AI Hardware Lab
-
-Building an environment where AI agents can participate directly in hardware investigation:
-
-**Observe → hypothesize → test → measure → analyze → iterate**
-
-The objective is not to eliminate the engineer.
-
-It is to dramatically increase the amount of engineering one person can perform.
-
-## Engineering Philosophy
-
-I care more about demonstrated behavior than assumptions.
-
-If documentation says something should work, test it.
-
-If documentation says something cannot work, test that too.
-
-AI makes it possible for an individual researcher to explore software stacks, hardware interfaces, documentation, source code, logs, measurements, and experimental results at a scale that previously required a much larger team.
-
-I'm interested in finding out what becomes possible when we use that capability deliberately.
-
-## Areas of Interest
-
-`AI Agents` · `Hardware Hacking` · `Linux` · `Vulkan` · `Mesa/RADV` · `GPU Computing` · `Embedded Systems` · `CAN Bus` · `ESP32` · `Reverse Engineering` · `3D Printing` · `Local AI` · `Systems Integration`
+</div>
 
 ---
 
-**Focused AI. Experimental hardware. Real-world validation.**
+I work where **AI, Linux, infrastructure, hardware, and product engineering** intersect. I develop self-hosted tools, specialized AI systems, experimental computing platforms, and practical software for problems that existing products don't solve well.
+
+My approach is hands-on: explore the constraints, build a prototype, test it on real systems, measure what actually happens, and iterate. AI is a force multiplier in that process—not a replacement for engineering judgment.
+
+## What I'm Building
+
+- **AI-native engineering:** Focused agents for investigation, code analysis, system administration, and complex development workflows.
+- **Self-hosted infrastructure:** Tools that give operators control over their data, deployment, integrations, and costs.
+- **Linux & unconventional hardware:** Repurposed GPUs, APUs, embedded boards, and purpose-built computing environments.
+- **Useful software:** Products for network operations, manufacturing, education, development, and everyday technical work.
+
+## Featured Projects
+
+| Project | What it's about |
+| :-- | :-- |
+| **[OMNIX OS](https://github.com/setnev/omnix-os)** | A Bazzite-based console experience for the AMD/ASRock BC-250, with a controller-first launcher, game library, system controls, and hardware-specific optimizations. *In active development.* |
+| **[BC-250 AI Server](https://github.com/setnev/bc250)** | Documented experiments turning repurposed BC-250 hardware into a Linux/Vulkan local-inference server, including performance measurements and an OpenAI-compatible LAN API. |
+| **[KytyPS5-Native](https://github.com/setnev/KytyPS5-Native)** | A fork exploring PS5 software compatibility and native GPU execution on PS5-derived hardware under Linux. |
+| **[LLM Gateway](https://github.com/setnev/llm-gateway)** | A multi-tenant, OpenAI-compatible gateway exploring request policy, model routing, usage controls, and observability. *Work in progress.* |
+| **[CodeStory](https://github.com/setnev/CodeStory)** | AI-assisted source-code walkthroughs that connect human-readable explanations to the code behind them. |
+| **[PlasticOS](https://github.com/setnev/PlasticOS)** | Operational tracking for small manufacturing and maker businesses: inventory, equipment, jobs, and the true cost of production. |
+| **[Litura](https://github.com/setnev/Litura)** | A reading-engagement project exploring continuous comprehension feedback instead of treating completed pages as proof of learning. |
+
+### Beyond the Public Repositories
+
+I also work on private and evolving projects, including **Zevro**, a self-hosted network management platform for MSP environments, and a **Dungeon**-based development infrastructure for AI-assisted workflows, diagnostics, and agent orchestration.
+
+These efforts share a goal: give small teams and independent builders capabilities usually locked behind complex or expensive platforms.
+
+## Hardware & Compatibility Research
+
+My hardware work spans Linux GPU bring-up, Mesa/RADV, Vulkan, SPIR-V, firmware investigation, experimental inference, embedded controls, and physical system integration.
+
+A recurring research platform is the **AMD BC-250 / GFX1013**: a compact, unusual APU that creates opportunities to explore local AI inference, graphics compatibility, console-oriented Linux, and the practical limits of repurposed hardware.
+
+I care about reproducible results. Benchmarks, test conditions, limitations, and failed experiments are as important as the headline outcome.
+
+## How I Work
+
+```text
+Observe → Research → Hypothesize → Prototype → Test → Measure → Refine
+```
+
+I use AI as a development collaborator for research, implementation, debugging, documentation, and test design. The human responsibility remains the same: define the problem, evaluate the output, verify the evidence, and make the final engineering decisions.
+
+**Principles I keep coming back to:**
+
+- **Reality over assumptions.** If something should work—or supposedly cannot—test it.
+- **Own the stack.** Prefer systems that can be inspected, self-hosted, repaired, and extended.
+- **Specialists over magic.** Focused AI agents with clear boundaries often beat a single opaque do-everything assistant.
+- **Make the experiment useful.** Turn research into a tool, a product, or documentation someone else can build on.
+- **Document the limits.** A prototype isn't a production release, and a benchmark isn't a guarantee.
+
+## Technical Focus
+
+`Linux` · `Python` · `TypeScript` · `JavaScript` · `PowerShell` · `AI Agents` · `Local LLMs` · `Self-Hosting` · `APIs` · `Vulkan` · `Mesa/RADV` · `GPU Computing` · `Embedded Systems` · `Reverse Engineering` · `3D Printing` · `Systems Integration`
+
+---
+
+<div align="center">
+
+**Build it. Break assumptions. Measure the result. Make it useful.**
+
+[Explore my repositories](https://github.com/setnev?tab=repositories)
+
+</div>
